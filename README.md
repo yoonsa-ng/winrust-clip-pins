@@ -32,3 +32,7 @@ Needs Rust 1.88 or newer and an installed WinRust.
 | Typing | Search text in both lists |
 
 Tested only on Windows 11 with WinRust 0.8.8. Written with the help of an AI assistant (Claude Code).
+
+## License
+
+[MIT](LICENSE)

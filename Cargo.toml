@@ -2,6 +2,7 @@
 name = "clip-pins"
 version = "1.0.0"
 edition = "2021"
+license = "MIT"
 publish = false
 
 [[bin]]
